@@ -1,5 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- ============ Primary (Quantum Purple) ============ -->
+    <color name="purple_100">#FFFFFF</color>
+    <color name="purple_99">#FDFBFF</color>
+    <color name="purple_98">#FDF8FF</color>
+    <color name="purple_95">#F7EEFF</color>
+    <color name="purple_90">#ECDFFF</color>
+    <color name="purple_80">#D2BCFF</color>
+    <color name="purple_70">#B79BFF</color>
+    <color name="purple_60">#9C73FF</color>
+    <color name="purple_50">#8147F1</color>
+    <color name="purple_40">#6718DD</color>
+    <color name="purple_35">#5D0BC3</color>
+    <color name="purple_30">#5200AB</color>
+    <color name="purple_25">#460091</color>
+    <color name="purple_20">#3A0078</color>
+    <color name="purple_10">#22004A</color>
+    <color name="purple_5">#14002D</color>
+    <color name="purple_0">#000000</color>
+
+    <!-- ============ Accent Cyan (ước lượng, cần xác nhận lại) ============ -->
+    <color name="cyan_accent">#3DD8FF</color>
+    <color name="cyan_accent_dim">#5FA9C0</color>
+
+    <!-- ============ Semantic tokens ============ -->
+    <color name="background_dark">@color/purple_0</color>
+    <color name="surface_dark">@color/purple_5</color>
+    <color name="surface_variant">@color/purple_10</color>
+    <color name="on_surface_high">@color/purple_100</color>
+    <color name="on_surface_medium">#B3A8C7</color>
+    <color name="on_surface_disabled">#6E6478</color>
+
+    <!-- ============ Error (ước lượng, cần xác nhận lại) ============ -->
+    <color name="error_red">#FF5449</color>
+
+    <!-- Trong suốt, dùng cho state selector -->
+    <color name="transparent">#00000000</color>
+
 </resources>

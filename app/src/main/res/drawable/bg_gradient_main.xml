@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Gradient nền chính (khớp BG_ASD041.png): tím đậm ở giữa/trên,
+  chuyển dần sang xanh navy/đen ở dưới.
+  Dùng làm windowBackground cho Splash/Onboarding, hoặc background
+  cho root layout của các màn hình chính.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="@color/purple_35"
+                android:centerColor="@color/purple_10"
+                android:endColor="@color/purple_0"
+                android:centerY="0.45" />
+        </shape>
+    </item>
+</layer-list>

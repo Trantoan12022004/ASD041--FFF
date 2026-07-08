@@ -1,9 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.ASD041GetFFFDailyDiamondsGuide2" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <style name="Base.Theme.FFFDiamond" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary -->
+        <item name="colorPrimary">@color/purple_60</item>
+        <item name="colorPrimaryVariant">@color/purple_40</item>
+        <item name="colorOnPrimary">@color/on_surface_high</item>
+
+        <!-- Secondary / Accent -->
+        <item name="colorSecondary">@color/cyan_accent</item>
+        <item name="colorOnSecondary">@color/purple_0</item>
+
+        <!-- Background & surface -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_surface_high</item>
+        <item name="colorError">@color/error_red</item>
+
+        <!-- Status bar / nav bar tối theo design -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/purple_0</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/purple_0</item>
+
+        <!-- Font mặc định toàn app — bỏ comment khi đã thêm font thật vào res/font -->
+        <!-- <item name="android:fontFamily">@font/app_font_regular</item> -->
+        <!-- <item name="fontFamily">@font/app_font_regular</item> -->
     </style>
 
-    <style name="Theme.ASD041GetFFFDailyDiamondsGuide2" parent="Base.Theme.ASD041GetFFFDailyDiamondsGuide2" />
+    <style name="Theme.FFFDiamond" parent="Base.Theme.FFFDiamond" />
+
+    <!-- Theme riêng cho Splash, dùng background gradient full-screen -->
+    <style name="Theme.FFFDiamond.Splash" parent="Theme.FFFDiamond">
+        <item name="android:windowBackground">@drawable/bg_gradient_main</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
 </resources>

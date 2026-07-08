@@ -1,3 +1,31 @@
 <resources>
-    <string name="app_name">ASD041. Get FFF Daily Diamonds Guide 2</string>
+    <string name="app_name">Get FFF Daily Diamond Guide</string>
+    <string name="home_title">Get FFF Daily Diamond Guide</string>
+
+    <string name="cat_emotes">Emotes</string>
+    <string name="desc_emotes">Unlock the expressive side, show your style and mood</string>
+
+    <string name="cat_pets">Pets</string>
+    <string name="desc_pets">Unlock the pets, enjoy and win every matches</string>
+
+    <string name="cat_bundles">Bundles</string>
+    <string name="desc_bundles">Bundles for more fashion, play to collect and enjoy</string>
+
+    <string name="cat_tips">Diamond Tips &amp; Tric</string>
+    <string name="desc_tips">Diamond tips, make it very easy and get more prize daily</string>
+
+    <string name="cat_weapons">Weapons</string>
+    <string name="desc_weapons">Get many weapons to stay fight and win every day</string>
+
+    <string name="cat_vehicles">Vehicles</string>
+    <string name="desc_vehicles">Get some vehicles for better riding, hide and still win fast</string>
+
+    <string name="cat_character">Diamond Character</string>
+    <string name="desc_character">Play with various characters and get more prize daily</string>
+
+    <string name="cat_calculator">Calculator</string>
+    <string name="desc_calculator">A simple and fast calculator for everyday mathematical needs</string>
+
+    <string name="cat_parachutes">Parachutes</string>
+    <string name="desc_parachutes">Impress others with various parachutes with excellent visual effects</string>
 </resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Selector cho AppRadioButton — khớp radio_button_unchecked.png:
+  unchecked = viền đen mảnh trên nền trắng/trong suốt,
+  checked   = viền + chấm giữa màu cyan.
+  Nếu bạn export sẵn 2 file PNG/SVG (checked.xml, unchecked.xml) từ Figma,
+  chỉ cần thay 2 item bên dưới trỏ tới các drawable đó.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <stroke android:width="2dp" android:color="@color/cyan_accent" />
+                    <solid android:color="@android:color/transparent" />
+                    <size android:width="20dp" android:height="20dp" />
+                </shape>
+            </item>
+            <item android:width="8dp" android:height="8dp" android:gravity="center">
+                <shape android:shape="oval">
+                    <solid android:color="@color/cyan_accent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <item android:state_checked="false">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="@color/on_surface_high" />
+            <solid android:color="@android:color/transparent" />
+            <size android:width="20dp" android:height="20dp" />
+        </shape>
+    </item>
+
+</selector>
