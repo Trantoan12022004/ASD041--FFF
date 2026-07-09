@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Nền đen -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/purple_0" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <!-- Viền là ảnh -->
+    <item>
+        <bitmap
+            android:src="@drawable/union_1"
+            android:gravity="fill" />
+    </item>
+</layer-list>

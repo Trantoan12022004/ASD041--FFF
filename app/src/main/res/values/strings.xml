@@ -28,4 +28,8 @@
 
     <string name="cat_parachutes">Parachutes</string>
     <string name="desc_parachutes">Impress others with various parachutes with excellent visual effects</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="exchange">Exchange</string>
+    <string name="insert_the_amount_of_diamonds">Insert the amount of diamonds</string>
 </resources>

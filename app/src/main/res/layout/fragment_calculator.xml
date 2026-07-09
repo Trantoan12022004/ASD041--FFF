@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_asd041">
+
+    <!-- 1. Toolbar -->
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar_common" />
+
+    <!-- 2. Khối Nhập liệu (Box 1) -->
+    <LinearLayout
+        android:id="@+id/boxInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="24dp"
+        android:background="@color/purple_5"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <EditText
+            android:id="@+id/etDiamondAmount"
+            style="@style/TextAppearance.App.Body"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Insert the amount of diamonds"
+            android:inputType="number"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/purple_100"
+            android:textColorHint="@color/on_surface_medium" />
+
+        <Button
+            android:id="@+id/btnExchange"
+            style="@style/AppButton.Filled"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Exchange" />
+    </LinearLayout>
+
+    <!-- 3. Khối Kết quả (Box 2) -->
+    <LinearLayout
+        android:id="@+id/boxResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/purple_5"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintTop_toBottomOf="@id/boxInput">
+
+        <TextView
+            style="@style/TextAppearance.App.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Buying this much diamond will cost:"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            style="@style/TextAppearance.App.Body"
+            android:layout_width="182dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center"
+            android:background="@drawable/union_2"
+            android:gravity="center"
+            android:text="0.0 $" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

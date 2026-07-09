@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.home.HomeFragment"
+        android:label="Home" >
+        <action
+            android:id="@+id/action_home_to_emotes"
+            app:destination="@id/emotesFragment" />
+        <action
+            android:id="@+id/action_home_to_tips"
+            app:destination="@id/tipsFragment" />
+        <action
+            android:id="@+id/action_home_to_calculator"
+            app:destination="@id/calculatorFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emotesFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Emotes.EmotesFragment"
+        android:label="Emotes" >
+        <action
+            android:id="@+id/action_emotes_to_emotesDetail"
+            app:destination="@id/emotesDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emotesDetailFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Emotes.EmotesDetailFragment"
+        android:label="Emote Details">
+        <argument
+            android:name="emoteId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_emotesDetail_to_emotes1"
+            app:destination="@id/emotes1Fragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/emotes1Fragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Emotes.SelectRankFragment"
+        android:label="Emotes 1">
+        <action
+            android:id="@+id/action_emotes1_to_emotesDetail"
+            app:destination="@id/emotesDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Tips.TipsFragment"
+        android:label="Tips">
+        <action
+            android:id="@+id/action_tips_to_tipsDetail"
+            app:destination="@id/tipsDetailFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/tipsDetailFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Tips.TipsDetailFragment"
+        android:label="Tips Detail">
+        <!-- Chuyển argument tipId về đúng màn hình chi tiết -->
+        <argument
+            android:name="tipId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/calculatorFragment"
+        android:name="com.example.asd041getfffdailydiamondsguide2.presentation.guide.Calculator.CalculatorFragment"
+        android:label="Calculator" />
+
+
+
+</navigation>
